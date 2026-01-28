@@ -1,0 +1,4 @@
+torch>=2.0,<3.0
+torchvision>=0.15,<0.16
+torchao>=0.15.0
+numpy>=1.23
